@@ -46,12 +46,12 @@ Total: **1,136** lines of code across **23** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-09-25 | 0 | 0 | 1 | 0 | 1 | 0 |
-| 90d | 2026-08-26 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last180d | 2026-05-28 | 0 | 0 | 1 | 0 | 1 | 0 |
-| 360d | 2025-11-29 | 0 | 0 | 3 | 0 | 5 | 0 |
-| last720d | 2024-12-04 | 1 | 9 | 7 | 4 | 20 | 18 |
+| 30d | 2026-10-26 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-09-26 | 0 | 0 | 1 | 0 | 1 | 0 |
+| 90d | 2026-08-27 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last180d | 2026-05-29 | 0 | 0 | 1 | 0 | 1 | 0 |
+| 360d | 2025-11-30 | 0 | 0 | 3 | 0 | 5 | 0 |
+| last720d | 2024-12-05 | 1 | 9 | 7 | 4 | 20 | 18 |
 
 ## Release assets
 
@@ -65,15 +65,6 @@ Total: **1,136** lines of code across **23** files in the top 5 languages.
 | [ggh_windows_arm64.exe](https://github.com/byawitz/ggh/releases/download/v0.1.5/ggh_windows_arm64.exe) | 3.5 MiB | `native/win/arm64` |
 | [ggh_windows_x86_64.exe](https://github.com/byawitz/ggh/releases/download/v0.1.5/ggh_windows_x86_64.exe) | 3.7 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **8** distros on [repology.org](https://repology.org/project/ggh). **3** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.1.5` | ✅ latest |
-| Nix unstable | `0.1.5` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for ggh lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ggh` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -83,4 +74,4 @@ Install metadata for ggh lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261124.yml` · 2026-11-24T11:03:07Z._
+_Snapshot: `data/card/261125.yml` · 2026-11-25T09:25:49Z._
